@@ -2,7 +2,7 @@ Welcome to the NewHonor-SpongePlugin wiki!
 
 
 
-##服主基础食用方法:
+## 服主基础食用方法:
 ### 1.创建头衔
 /honor admin add 头衔id 头衔效果
 来创建一个头衔
@@ -20,7 +20,7 @@ Welcome to the NewHonor-SpongePlugin wiki!
 /honor admin effects 头衔id 药水效果组id
 
 
-##玩家食用方法:
+## 玩家食用方法:
 /honor list 
 显示自己拥有和正在使用的头衔
 
