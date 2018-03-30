@@ -1,6 +1,15 @@
 Welcome to the NewHonor-SpongePlugin wiki!
 
+## 插件使用注意事项&说明
+* &为颜色代码符号
+* default头衔为玩家默认一直拥有并且默认使用的头衔
+* displayhonor 也就是在头顶显示头衔该功能因为技术原因暂未开放
+* 基本权限节点
+* newhonor.use
+* newhonor.settings
 
+* 管理员用权限节点
+* newhonor.admin
 
 ## 服主基础食用方法:
 ### 1.创建头衔
