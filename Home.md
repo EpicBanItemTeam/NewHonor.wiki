@@ -3,7 +3,10 @@ Welcome to the NewHonor-SpongePlugin wiki!
 ## 插件使用注意事项&说明
 * &为颜色代码符号
 * default头衔为玩家默认一直拥有并且默认使用的头衔
-* displayhonor 也就是在头顶显示头衔该功能因为技术原因暂未开放
+* 需要使用并且显示头衔才会拥有头衔的药水效果
+* honor.conf的头衔下的getMessage节点可以设置获得头衔时全服广播信息
+* {newhonor} 表示头衔实际使用效果   在getMessage节点下{playername}代表玩家名字
+
 * 基本权限节点
 * newhonor.use
 * newhonor.settings
@@ -30,13 +33,6 @@ Welcome to the NewHonor-SpongePlugin wiki!
 
 
 ## 玩家食用方法:
-/honor list 
-显示自己拥有和正在使用的头衔
-
-/honor use 头衔id
-使用一个拥有的头衔
-
-/honor settings 选项 true/false
-修改是否显示头衔以及是否获得头衔的药水效果
-注:不显示头衔即使使用了头衔还是无法获得药水效果
+输入/honor 食用
+允许加点配料
 
