@@ -2,7 +2,7 @@ Welcome to the NewHonor-SpongePlugin wiki!
 
 ## 插件使用注意事项&说明
 * &为颜色代码符号
-* default头衔为玩家默认一直拥有并且默认使用的头衔
+* default头衔为玩家默认一直拥有并且默认使用的头衔(无法take)
 * 需要使用并且显示头衔才会拥有头衔的药水效果
 * honor.conf的头衔下的getMessage节点可以设置获得头衔时全服广播信息
 * {newhonor} 表示头衔实际使用效果   在getMessage节点下{playername}代表玩家名字
