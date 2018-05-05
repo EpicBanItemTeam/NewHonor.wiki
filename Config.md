@@ -1,6 +1,6 @@
 `\
-#enable check update\
-check-update=false\
+#enable check update \
+check-update=false \
 #compatibleUChat and the PlaceHolder is {newhonor}\
 compatibleUChat=false\
 #change the dir that data save in\
