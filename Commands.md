@@ -16,4 +16,10 @@ honor admin take <user(s)> <honodid> —— take user(s) honor(s)\
 honor admin reload ——reload the plugin config & data\
 honor admin refresh ——refresh the plugin memory
 
-
+### effects
+honor effects set <EffectGroupID> <PotionEffectID> <PotionEffectLevel> ——set an EffectGroup PotionEffect &level\
+honor effects delete <EffectGroupID> ——delete an EffectGroup\
+honor effects remove <EffectGroupID> <PotionEffectID> ——remove a PotionEffect from an EffectGroup\
+honor effects info <EffectGroupID>\
+honor effects listAllCreatedEffects\
+honor effects listAllPotionEffects
