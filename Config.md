@@ -1,16 +1,21 @@
-`\
-#enable check update \
-check-update=false \
+
+#enable check update\
+check-update=false 
+
 #compatibleUChat and the PlaceHolder is {newhonor}\
-compatibleUChat=false\
+compatibleUChat=false
+
 #change the dir that data save in\
-data-dir-path=default\
+data-dir-path=default
+
 #display honor in player head\
-displayHonor=false\
+displayHonor=false
+
 #enable default listener to add honor while displaying honor\
-force-enable-default-listener=false\
+force-enable-default-listener=false
+
 #choose the language \
-lang="en_US"\
+lang="en_US"
+
 #add placeholder to PAPI and placeholderID:newhonor      (%newhonor%)\
-usePAPI=false\
-`
+usePAPI=false
