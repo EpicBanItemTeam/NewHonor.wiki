@@ -1,11 +1,11 @@
-###honor
+### honor
 honor list [user] ——list user has honors\
 honor admin ——see the admin commands\
 honor effects ——EffectGroup commands \
 honor settings ——honor settings command
 
 
-###admin
+### admin
 honor admin add <honorID> <honor> ——add an honor \
 honor admin set <honorID> <honor> ——change an honor\
 honor admin delete <honorID> ——delete an honor\
@@ -14,6 +14,6 @@ honor admin effects <honorID> <effectsID> ——set the honor apply an EffectGro
 honor admin give <user(s)> <honorid> —— give user(s) honor(s)\
 honor admin take <user(s)> <honodid> —— take user(s) honor(s)\
 honor admin reload ——reload the plugin config & data\
-honor admin refresh ——refresh the plugin memory\
+honor admin refresh ——refresh the plugin memory
 
 
