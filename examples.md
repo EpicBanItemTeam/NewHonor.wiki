@@ -1,32 +1,27 @@
-PlayerData
-`
-enableEffects=true
-honors=[
-    default,
-    admin
-]
-usehonor=true\
-using=admin\
-`
+PlayerData\
+`enableEffects=true`\
+`honors=[`\
+    `default,`\
+    `admin`\
+`]`\
+`usehonor=true`\
+`using=admin`
 
-honor
-`
-admin {
-    value="[&1ADMIN&r]"
-}
-default {
-    value="[Player]"
-}
-鱼塘塘主 {
-    effects=鱼塘塘主的光环
-    value="[&6鱼塘塘主&f]"
-}
-`
 
-effect group 
-`
-effects=[
-    "minecraft:water_breathing,10",
-    "minecraft:speed,0"
-]
-`
+honor\
+`admin {`\
+    `value="[&1ADMIN&r]"`\
+`}`\
+`default {`\
+    `value="[Player]"`\
+`}`\
+`鱼塘塘主 {`\
+    `effects=鱼塘塘主的光环`\
+    `value="[&6鱼塘塘主&f]"`\
+`}`
+
+effect group \
+`effects=[`\
+    `"minecraft:water_breathing,10",`\
+    `"minecraft:speed,0"`\
+`]`
