@@ -1,5 +1,5 @@
 
-#enable check update\
+#enable check-update\
 check-update=false 
 
 #compatibleUChat and the PlaceHolder is {newhonor}\
