@@ -5,8 +5,8 @@ honors=[
     default,
     admin
 ]
-usehonor=true
-using=admin
+usehonor=true\
+using=admin\
 `
 
 honor
