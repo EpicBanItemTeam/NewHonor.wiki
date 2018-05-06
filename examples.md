@@ -1,4 +1,4 @@
-## PlayerData\
+## PlayerData
 `enableEffects=true`\
 `honors=[`\
     `default,`\
@@ -8,7 +8,7 @@
 `using=admin`
 
 
-## honor\
+## honor
 `admin {`\
     `value="[&1ADMIN&r]"`\
 `}`\
@@ -20,7 +20,7 @@
     `value="[&6鱼塘塘主&f]"`\
 `}`
 
-## effect group \
+## effect group 
 `effects=[`\
     `"minecraft:water_breathing,10",`\
     `"minecraft:speed,0"`\
