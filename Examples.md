@@ -39,5 +39,5 @@
 `displayHonor=true`\
 `force-enable-default-listener=false`\
 `lang="zh_CN"`\
-`usePAPI=false`\
+`usePAPI=false`
 
