@@ -25,3 +25,19 @@
     `"minecraft:water_breathing,10",`\
     `"minecraft:speed,0"`\
 `]`
+
+## config
+`check-update=false`\
+`compatibleUChat=false`\
+`data-dir-path=default`\
+`default-honors-settings {`\
+    `enable=true`\
+    `honors=[`\
+        `default`\
+    `]`\
+`}`\
+`displayHonor=true`\
+`force-enable-default-listener=false`\
+`lang="zh_CN"`\
+`usePAPI=false`\
+
