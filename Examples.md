@@ -26,6 +26,21 @@
     `"minecraft:speed,0"`\
 `]`
 
+`halo {`\
+	`freename {`\
+		`radius=5.0`\
+		`effects=[`\
+		`"minecraft:speed,0"`\
+		`]`\
+	`}`\
+	`anynameelse {`\
+		`radius=1`\
+		`effects=[`\
+		`"minecraft:regeneration,1"`\
+`		]`\
+	`}`\
+`}`
+
 ## config
 `check-update=false`\
 `compatibleUChat=false`\
