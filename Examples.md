@@ -33,18 +33,18 @@ effects=[
 ]
 
 halo {
-	freename {
-		radius=5.0
-		effects=[
-		"minecraft:speed,0"
-		]
-	}
-	anynameelse {
-		radius=1
-		effects=[
-		"minecraft:regeneration,1"
-		]
-	}
+    freename {
+        radius=5.0
+        effects=[
+        "minecraft:speed,0"
+        ]
+    }
+    anynameelse {
+        radius=1
+        effects=[
+        "minecraft:regeneration,1"
+        ]
+    }
 }
 ```
 
