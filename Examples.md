@@ -1,5 +1,6 @@
 ## PlayerData
 ```
+potionEffectsDurationTick=60
 enableEffects=true
 honors=[
     default,
