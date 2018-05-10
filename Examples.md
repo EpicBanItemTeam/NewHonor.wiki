@@ -1,3 +1,5 @@
+## NewHonorv1.6.2 Example config
+
 ## PlayerData
 ```
 enableEffects=true
