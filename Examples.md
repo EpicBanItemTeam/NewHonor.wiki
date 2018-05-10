@@ -1,6 +1,5 @@
 ## PlayerData
 ```
-potionEffectsDurationTick=60
 enableEffects=true
 honors=[
     default,
@@ -28,6 +27,7 @@ default {
 
 ## effect group 
 ```
+potionEffectsDurationTick=60
 effects=[
     "minecraft:water_breathing,10",
     "minecraft:speed,0"
