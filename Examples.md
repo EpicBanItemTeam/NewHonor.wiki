@@ -1,4 +1,4 @@
-## NewHonorv1.6.2 Example config
+## NewHonorv1.6.2.2 Example config
 
 ## PlayerData
 ```
