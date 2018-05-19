@@ -11,3 +11,18 @@ newhonor.admin ——the admin commands permission
 
 
 The color character:&
+
+
+### Common Questions
+Q: How to display honor in the tab & head
+A: see wiki "config" | "example"
+
+Q: How to add honor and give it to players and use it
+A:```
+//admin 
+honor admin add honorid [honor]
+honor admin give honorid player
+//player
+honor list
+//then player click the honor that he received
+```
