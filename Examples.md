@@ -69,3 +69,46 @@ usePAPI=false
 ```
 
 
+effects config v2.0.0 example
+```
+effects{
+    effects =[
+    "minecraft:water_breathing,10"
+	]
+	delay="0"
+	random{
+		randomSpeed{
+			show=true
+			potionEffectsDurationTick=60
+			delay="2~5"
+			chance=0.5
+			effects=[
+			"minecraft:speed,0"
+			]
+		}
+	}
+}
+
+halo {
+    anyname {
+		include-me=true
+		potionEffectsDurationTick=60
+		delay="10~20,60~120"
+		chance=0.5
+        radius=5.0
+        effects=[
+        "minecraft:jump_boost,0"
+        ]
+    }
+    anynameelse {
+		include-me=true
+		delay="1,10"
+        radius=1
+        effects=[
+        "minecraft:regeneration,1"
+        ]
+    }
+}
+```
+
+
