@@ -91,18 +91,18 @@ effects{
 
 halo {
     anyname {
-		include-me=true
-		potionEffectsDurationTick=60
-		delay="10~20,60~120"
-		chance=0.5
+	include-me=true
+	potionEffectsDurationTick=60
+	delay="10~20,60~120"
+	chance=0.5
         radius=5.0
         effects=[
         "minecraft:jump_boost,0"
         ]
     }
     anynameelse {
-		include-me=true
-		delay="1,10"
+	include-me=true
+	delay="1,10"
         radius=1
         effects=[
         "minecraft:regeneration,1"
