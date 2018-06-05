@@ -2,32 +2,38 @@
 
 ## PlayerData
 ```
+#这个玩家是否应用药水效果
 enableEffects=true
+#这个玩家拥有的头衔表
 honors=[
     default,
     admin,
     鱼塘塘主
 ]
+#是否使用头衔
 usehonor=true
+#正在使用的头衔
 using=default
 ```
 
 
 ## honor
 ```
+#头衔id 里面的value为头衔实际效果
 admin {
     value="[&1ADMIN&r]"
 }
 default {
     value="[Player]"
 }
+#里面的effects为使用的药水效果组
 鱼塘塘主 {
     effects=鱼塘塘主的光环
     value="[&6鱼塘塘主&f]"
 }
 ```
 
-## effect group 
+## effect group (before v2.0.0)
 ```
 potionEffectsDurationTick=60
 effects=[
@@ -53,35 +59,53 @@ halo {
 
 ## config
 ```
+#检查更新
 check-update=false
+#兼容uchat变量
 compatibleUChat=false
+#数据文件夹位置
 data-dir-path=default
+#默认头衔设置
 default-honors-settings {
     enable=true
     honors=[
         default
     ]
 }
+#是否displayHonor
 displayHonor=true
+#强制开启默认的Listener
 force-enable-default-listener=false
+#语言文件
 lang="zh_CN"
+#是否使用PAPI变量
 usePAPI=false
 ```
 
 
 effects config v2.0.0 example
 ```
+#头衔拥有者自身buffnode
 effects{
+    #都有啥药水效果组
     effects =[
     "minecraft:water_breathing,10"
     ]
+    #多少秒刷新一次药水效果
     delay="0"
+    #随机自身药水效果组
     random{
+        #randomSpeed可以改成你任意你自己想的名字
         randomSpeed{
+            #是否显示粒子效果
             show=true
+            #这个组药水效果持续多少tick
             potionEffectsDurationTick=60
+            #多少秒刷新(支持随机参数)
             delay="2~5"
+            #刷新后有多少概率会获得
             chance=0.5
+            #详细药水效果设置
             effects=[
             "minecraft:speed,0"
             ]
@@ -89,12 +113,18 @@ effects{
     }
 }
 
+#光环node设置
 halo {
+    #anyname为你自己起的node名字
     anyname {
+        #头衔拥有者是否会获得这个光环buff的buff
         include-me=true
+        #药水效果持续多少tick
         potionEffectsDurationTick=60
+        #多少秒刷新一次
         delay="10~20,60~120"
         chance=0.5
+        #光环buff
         radius=5.0
         effects=[
         "minecraft:jump_boost,0"
