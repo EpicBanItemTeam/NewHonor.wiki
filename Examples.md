@@ -124,7 +124,7 @@ halo {
         #多少秒刷新一次
         delay="10~20,60~120"
         chance=0.5
-        #光环buff
+        #光环buff半径
         radius=5.0
         effects=[
         "minecraft:jump_boost,0"
