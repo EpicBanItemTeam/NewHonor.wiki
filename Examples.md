@@ -1,4 +1,4 @@
-## NewHonorv1.6.2.2 Example config
+## NewHonor Example config
 
 ## PlayerData
 ```
@@ -83,7 +83,7 @@ usePAPI=false
 ```
 
 
-effects config v2.0.0 example
+## effects config v2.0.0 example
 ```
 #头衔拥有者自身buffnode
 effects{
