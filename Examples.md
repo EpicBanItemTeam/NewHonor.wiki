@@ -87,7 +87,7 @@ usePAPI=false
 ```
 #头衔拥有者自身buffnode
 effects{
-    #都有啥药水效果组
+    #都有啥药水效果
     effects =[
     "minecraft:water_breathing,10"
     ]
