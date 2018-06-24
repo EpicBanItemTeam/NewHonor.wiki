@@ -22,6 +22,7 @@ using=default
 #头衔id 里面的value为头衔实际效果
 admin {
     value="[&1ADMIN&r]"
+    getMessage="恭喜{playername}获得{newhonor}"
 }
 default {
     value="[Player]"
