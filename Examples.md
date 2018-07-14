@@ -92,6 +92,25 @@ effects{
     effects =[
     "minecraft:water_breathing,10"
     ]
+
+    #粒子效果
+    particles {
+       #one is any name u want
+        one {
+            #the type of the particle
+            type="minecraft:heart"
+            velocity="-2.5, 0, -2.5"
+            quantity=100
+            offset="2.5, 0, 2.5"
+        }
+        two {
+            type="minecraft:heart"
+            velocity="-2.5, 0, -2.5"
+            quantity=100
+            offset="2.5, 0, 2.5"
+        }
+    }
+
     #多少秒刷新一次药水效果
     delay="0"
     #随机自身药水效果组
