@@ -38,9 +38,6 @@ SQL-settings {
 #check plugins has new version | 检查插件是否有新的正式版本
 check-update=false
 
-#UChat compatible | 兼容UChat 提供占位符
-compatibleUChat=false
-
 #Local Player Data directory | 本地玩家数据储存路径
 data-dir-path=default
 
@@ -63,10 +60,4 @@ force-enable-default-listener=true
 
 #语言 | llanguage
 lang="zh_CN"
-
-#适用nucleus变量
-nucleus-placeholder=false
-
-#使用PAPI变量 | use PlaceHolder API
-usePAPI=true
 ```
