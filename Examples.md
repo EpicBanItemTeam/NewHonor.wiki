@@ -129,6 +129,16 @@ effects{
             effects=[
             "minecraft:speed,0"
             ]
+			
+			#粒子效果
+            particles {
+                name {
+                    type="minecraft:heart"
+                    velocity="-2.5, 0, -2.5"
+                    quantity=100
+                    offset="2.5, 0, 2.5"
+                }
+            }
         }
     }
 }
@@ -149,6 +159,17 @@ halo {
         effects=[
         "minecraft:jump_boost,0"
         ]
+		
+		
+		#粒子效果 获得这个光环的玩家会为粒子效果中心 | The player who got the halo effect will be the center
+        particles {
+            name {
+                type="minecraft:heart"
+                velocity="-2.5, 0, -2.5"
+                quantity=100
+                offset="2.5, 0, 2.5"
+            }
+        }
     }
     anynameelse {
         include-me=true
