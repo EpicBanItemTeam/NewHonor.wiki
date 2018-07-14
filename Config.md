@@ -57,8 +57,16 @@ default-honors-settings {
 
 #利用scoreboard在头顶和tab显示头衔 | use scoreboard display honor on the head & tab
 displayHonor=true
+
+#启用默认加头衔的代码 即使开启了displayHonor功能 | force enable default listener to show honor when enabled displayHonor
 force-enable-default-listener=true
+
+#语言 | llanguage
 lang="zh_CN"
+
+#适用nucleus变量
 nucleus-placeholder=false
+
+#使用PAPI变量 | use PlaceHolder API
 usePAPI=true
 ```
