@@ -130,7 +130,7 @@ effects{
             "minecraft:speed,0"
             ]
 			
-			#粒子效果
+            #粒子效果
             particles {
                 name {
                     type="minecraft:heart"
@@ -161,7 +161,7 @@ halo {
         ]
 		
 		
-		#粒子效果 获得这个光环的玩家会为粒子效果中心 | The player who got the halo effect will be the center
+        #粒子效果 获得这个光环的玩家会为粒子效果中心 | The player who got the halo effect will be the center
         particles {
             name {
                 type="minecraft:heart"
