@@ -45,7 +45,7 @@ data-dir-path=default
 default-honors-settings {
     #是否启用默认拥有头衔功能 |enable default honors
     enable=true
-    #默认头衔id | honors id
+    #玩家默认拥有头衔id列表 | honors id
     honors=[
         default,
         otherHonorID
