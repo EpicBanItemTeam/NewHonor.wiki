@@ -60,4 +60,8 @@ force-enable-default-listener=true
 
 #语言 | llanguage
 lang="zh_CN"
+
+#权限管理拥有的头衔 如果开启 插件自身自带指令将不能给予和移除玩家头衔了   只能给玩家权限来给予头衔
+#if set true, you can't give player by NewHonorCommand .You can only give player honors by permission
+permission-manage=false
 ```
