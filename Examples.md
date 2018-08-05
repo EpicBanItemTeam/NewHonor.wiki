@@ -58,27 +58,7 @@ halo {
 }
 ```
 
-## config v2.0.0
-```
-#检查更新
-check-update=false
-#数据文件夹位置
-data-dir-path=default
-#默认头衔设置
-default-honors-settings {
-    enable=true
-    #玩家默认拥有的头衔列表
-    honors=[
-        default
-    ]
-}
-#是否displayHonor
-displayHonor=true
-#强制开启默认的Listener
-force-enable-default-listener=false
-#语言文件
-lang="zh_CN"
-```
+## config  —— see config page
 
 
 ## effects config v2.0.0 example
