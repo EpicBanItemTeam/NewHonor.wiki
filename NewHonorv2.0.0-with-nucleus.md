@@ -5,6 +5,6 @@ try to change nucleus config file like this\
 // put {{pl:newhonor:newhonor}} in prefix\
 //This is main.conf file in nucleus config dir
 
-If you find that the honor show twice in a message\
-try to enable overwrite-early-prefix
+If you find that the honor repeat twice in a message\
+try to enable overwrite-early-prefix in nucleus config – main.conf
 
