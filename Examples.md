@@ -17,7 +17,7 @@ using=default
 ```
 
 
-## honor
+## honor (honor.conf)
 ```
 #头衔id 里面的value为头衔实际效果
 admin {
