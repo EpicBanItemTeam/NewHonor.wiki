@@ -92,6 +92,8 @@ effects{
     effects =[
     "minecraft:water_breathing,10"
     ]
+    #duration tick
+    potionEffectsDurationTick=60
 
     #粒子效果
     particles {
