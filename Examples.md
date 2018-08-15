@@ -32,6 +32,29 @@ default {
     effects=鱼塘塘主的光环
     value="[&6鱼塘塘主&f]"
 }
+
+Baka {
+    #The display text value (for displayHonor  //If you don't set it, display will use general value
+    #You can set only one or as many as you want.
+    #The number after ";;" means the delay tick to next
+    #If you don't type the delay to one value, we will use the default value "intervalTicks"
+    displayValue=[
+        "[&0⑨&r]",
+        "[&1⑨&r]",
+        "[&2⑨&r]",
+        "[&3Baka⑨&r];;10",
+        "[&4⑨&r]",
+        "[&5⑨&r]",
+        "[&6⑨&r]",
+        "[&7⑨&r]",
+        "[&8⑨&r]",
+        "[&9⑨&r]"
+    ]
+    #the delay tick to change next displayValue
+    intervalTicks=1
+    #The general honor text value
+    value="[&bBaka⑨&r]"
+}
 ```
 
 ## effect group (before v2.0.0)
