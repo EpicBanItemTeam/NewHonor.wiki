@@ -12,6 +12,10 @@ newhonor.admin ——the admin commands permission
 
 The color character:&
 
+commands:\
+/honor\
+/honor admin\
+/honor effects
 
 ### Common Questions
 Q: How to display honor in the tab & head
@@ -22,7 +26,7 @@ A:
 ```
 //admin 
 honor admin add honorid [honor]
-honor admin give honorid player
+honor admin give honorid playername
 //player
 honor list
 //then player click the honor that he received
