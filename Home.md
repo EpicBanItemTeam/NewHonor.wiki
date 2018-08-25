@@ -31,3 +31,6 @@ honor admin give honorid playername
 honor list
 //then player click the honor that he received
 ```
+
+Q: The honor doesn't display in the chat with newhonorv2.0.0 or latest\
+A: See https://github.com/euOnmyoji/NewHonor-plugin-for-sponge/wiki/NewHonorv2.0.0-with-nucleus
