@@ -10,4 +10,4 @@ try to enable overwrite-early-prefix in nucleus config – main.conf
 
 
 
-If you don't want to change the nucleus config\, you cant enable 'force-enable-default-listener' in newhonor config "config.conf"
+If you don't want to change the nucleus config\, you cant enable `force-enable-default-listener` in newhonor config "config.conf"
