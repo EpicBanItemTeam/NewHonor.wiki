@@ -54,7 +54,7 @@ Baka {
     intervalTicks=1
     #The general honor text value
     value="[&bBaka⑨&r]"
-item-value = {
+    item-value = {
         ContentVersion=1
         Count=1
         ItemType="minecraft:ice"
