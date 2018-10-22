@@ -54,6 +54,21 @@ Baka {
     intervalTicks=1
     #The general honor text value
     value="[&bBaka⑨&r]"
+item-value = {
+        ContentVersion=1
+        Count=1
+        ItemType="minecraft:ice"
+        UnsafeDamage=0
+        UnsafeData {
+            display {
+                Lore=[
+                    "§3冰符「完美冻结」"
+                    "§aB§ba§ck§da§6!"
+                ]
+                Name="§3最强の头衔！"
+            }
+        }
+    }
 }
 ```
 
