@@ -50,6 +50,22 @@ Baka {
         "[&8⑨&r]",
         "[&9⑨&r]"
     ]
+
+    #v2.5.0 and latest
+    #the time to change next one is the same as displayValue
+    suffixValue=[
+        "←Baka",
+        "←Baka",
+        "←Baka",
+        "[&3⑨&r]",
+        "←Baka",
+        "←Baka",
+        "←Baka",
+        "←Baka",
+        "←Baka",
+        "←Baka"
+    ]
+
     #the delay tick to change next displayValue
     intervalTicks=1
     #The general honor text value
