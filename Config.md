@@ -65,3 +65,8 @@ lang="zh_CN"
 #if set true, you can't give player by NewHonorCommand .You can only give player honors by permission
 permission-manage=false
 ```
+
+## v2.5.x config
+```
+咕咕咕
+```
