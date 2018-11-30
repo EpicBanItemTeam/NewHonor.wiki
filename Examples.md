@@ -2,7 +2,7 @@
 
 ## PlayerData
 ```
-#这个玩家是否应用药水效果
+#这个玩家是否应用效果组
 enableEffects=true
 #这个玩家拥有的头衔表
 honors=[
@@ -27,7 +27,7 @@ admin {
 default {
     value="[Player]"
 }
-#里面的effects为使用的药水效果组
+#里面的effects为使用的效果组id
 鱼塘塘主 {
     effects=鱼塘塘主的光环
     value="[&6鱼塘塘主&f]"
