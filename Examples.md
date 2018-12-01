@@ -117,13 +117,13 @@ halo {
 
 ## effects config v2.0.0 example
 ```
-#头衔拥有者自身buffnode
+#头衔拥有者自身效果node
 effects{
-    #都有啥药水效果
+    #药水效果id
     effects =[
     "minecraft:water_breathing,10"
     ]
-    #duration tick
+    #药水效果持续tick
     potionEffectsDurationTick=60
 
     #粒子效果
@@ -144,13 +144,13 @@ effects{
         }
     }
 
-    #多少秒刷新一次药水效果
+    #多少秒刷新一次效果组
     delay="0"
-    #随机自身药水效果组
+    #随机效果组
     random{
         #randomSpeed可以改成你任意你自己想的名字
         randomSpeed{
-            #是否显示粒子效果
+            #药水是否显示粒子效果
             show=true
             #这个组药水效果持续多少tick
             potionEffectsDurationTick=60
